@@ -1,0 +1,6 @@
+{
+  "name": "Dive - Ocean & Scuba Explorer",
+  "description": "A deep sea ocean simulator, scuba logbook, NDL safety calculator, global dive site catalog, and AI divemaster assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
